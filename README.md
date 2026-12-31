@@ -10,6 +10,8 @@ A star-themed mini keypad with fingerprint detection, rubber padding, and a cust
 | **[WeAct Windows Hello USB Fingerprint Reader](https://www.aliexpress.us/item/3256812507581057.html?gatewayAdapt=glo2usa)** |
 | **[Adafruit CH334F Mini](https://www.adafruit.com/product/5999?srsltid=AY6E9623MtWo7-mdWb8KJ-wWSQR3RSH1aV8RcgKJPRnb9r6lKlJW_YeU)** |
 | **[USB C Plug to 4-pin XH](https://www.adafruit.com/product/6545?gad_source=1&gad_campaignid=23986111167&gclid=CjwKCAiA0c3ZBhAoEiwAYgvBU2VSTLXOc6867zb1a4cvvcGXns809mDNOmf3DfWZqR8LgbY2umCy5hoCDZQQAvD_BwE)** |
+| **[Uxcell M2 Female to Female Standoffs](https://www.harfington.com/products/p-1050114?srsltid=AY6E960IrYAYYoVVzNDDO-pVN4dIHRJbQ0O8DMfJQmrb6nc3R8oZsdVH)** |
+| **[M2 x 3mm Screws (For PCB/Plate Standoffs](https://www.harfington.com/products/p-1189691?currency=USD&country=US&variant=42111248105721&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=f8e35277684b&utm_term=261020-US-Pmax-HW-fastener&utm_content=ywh&gad_source=1&gad_campaignid=24370156779&gclid=CjwKCAiAl9jZBhBkEiwAyPbaHRSCPX4Lumt7tlSkX69BnRC3ct8hV4NA0pT6pKI4Dp2EQrBUf0PoYBoCnl8QAvD_BwE)** |
 | **5x 1N4148 DO-35 Diodes** |
 | **1x EC11 Rotary Encoder** |
 | **50k Potentiometer (T93YA-50K-ND)** |
