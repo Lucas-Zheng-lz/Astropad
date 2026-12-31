@@ -16,12 +16,12 @@ A star-themed mini keypad with fingerprint detection, rubber padding, and a cust
 | **1x XIAO RP2040 DIP** |
 
 ## Resources / References
-[RP2040 Datasheet](https://files.seeedstudio.com/wiki/XIAO-RP2040/res/rp2040_datasheet.pdf)
-[AI03 Wiki](https://wiki.ai03.com/books/pcb-design)
-[Marbastlib](https://github.com/ebastler/marbastlib/tree/main)
-[OrpheusPad](https://github.com/hackclub/hackpad/tree/clean/extras/orpheuspad)
-[QMK](https://docs.qmk.fm/how_a_matrix_works)
-[Lucky65-V2-Fingerprint-Reader](https://github.com/CopyRited/Lucky65-V2-Fingerprint-Reader/tree/main)
-[HackClub Hackpad](https://hackpad.hackclub.com/resources)
-[Adafruit CH334F MINI Breakout](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ch334f-mini-4-port-usb-hub-breakout.pdf)
-[WeActStudio.WindowsHello](https://github.com/WeActStudio/WeActStudio.WindowsHello/tree/main)
+* [RP2040 Datasheet](https://files.seeedstudio.com/wiki/XIAO-RP2040/res/rp2040_datasheet.pdf)
+* [AI03 Wiki](https://wiki.ai03.com/books/pcb-design)
+* [Marbastlib](https://github.com/ebastler/marbastlib/tree/main)
+* [OrpheusPad](https://github.com/hackclub/hackpad/tree/clean/extras/orpheuspad)
+* [QMK](https://docs.qmk.fm/how_a_matrix_works)
+* [Lucky65-V2-Fingerprint-Reader](https://github.com/CopyRited/Lucky65-V2-Fingerprint-Reader/tree/main)
+* [HackClub Hackpad](https://hackpad.hackclub.com/resources)
+* [Adafruit CH334F MINI Breakout](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ch334f-mini-4-port-usb-hub-breakout.pdf)
+* [WeActStudio.WindowsHello](https://github.com/WeActStudio/WeActStudio.WindowsHello/tree/main)
