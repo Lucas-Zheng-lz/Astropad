@@ -27,3 +27,4 @@ A star-themed mini keypad with fingerprint detection, rubber padding, and a cust
 * [HackClub Hackpad](https://hackpad.hackclub.com/resources)
 * [Adafruit CH334F MINI Breakout](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ch334f-mini-4-port-usb-hub-breakout.pdf)
 * [WeActStudio.WindowsHello](https://github.com/WeActStudio/WeActStudio.WindowsHello/tree/main)
+* [Flurples Summit (Learned the thought process behind making a keyboard and other insights through video and design)](https://github.com/flurples/summit)
